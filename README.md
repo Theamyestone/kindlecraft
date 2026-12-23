@@ -1,6 +1,6 @@
 # KindleCraft
 
-KindleCraft is Minecraft rd-132211 running full-screen on a jailbroken Kindle Colorsoft, with touch controls. The Linux image, Java, X11 and the game are all in one package.
+KindleCraft is Minecraft rd-132211 running full-screen on a jailbroken Kindle, with touch controls. The Linux image, Java, X11 and the game are all in one package.
 
 ## Install with KPM
 
@@ -23,5 +23,9 @@ Then open **KindleCraft** from the Kindle Library.
 
 ## Needs
 
-- Jailbroken Kindle Colorsoft with KPM
+- Jailbroken Kindle with KPM
 - WiFi and about 2 GB free on `/mnt/us`
+
+## Tested devices
+
+- Kindle Colorsoft Signature Editon 32GB jailbroken with Vera
