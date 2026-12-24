@@ -4,6 +4,8 @@ KindleCraft runs Minecraft rd-132211 full-screen on a jailbroken Kindle, with to
 
 ## Packages
 
+Version: beta-1.0
+
 KPM repo: https://theamyestone.github.io/repo/kpm/manifest.v2.json
 
     kpm add-repo https://theamyestone.github.io/repo/kpm/manifest.v2.json
