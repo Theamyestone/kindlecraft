@@ -1,23 +1,30 @@
-# Theamyestone repo
+# KindleCraft
 
-KindleCraft packages for Kindle Colorsoft.
+KindleCraft runs Minecraft rd-132211 full-screen on a jailbroken Kindle, with touch controls.
 
-## KPM repository
+## Packages
 
-Manifest: `kpm/manifest.v2.json`
+KPM repo: https://theamyestone.github.io/repo/kpm/manifest.v2.json
 
-Package: `kindlecraft-standalone` (KindleCraft Standalone)
+    kpm add-repo https://theamyestone.github.io/repo/kpm/manifest.v2.json
+    kpm update
 
-One-file installer: `kindlecraft-standalone.sh`
+- `kindlecraft` — the interactive installer. It checks your Kindle, patches the game for it, and asks you to copy 2 files from a PC over USB.
+- `kindlecraft-standalone` — downloads the 2 ready-made files over WiFi, patches the game for your Kindle and sets up.
 
-## USB files
+## One-file installer (kindlecraft)
 
-The setup wizard asks you to copy these 2 files to the Kindle with a USB cable:
+`kindlecraft.sh` contains the `kindlecraft` package. Run it on the Kindle as root:
 
-- `files/rd-132211.jar` → `minecraft` folder on the Kindle
-- `files/linux.ext3.zst` → top folder of the Kindle drive
+    sh kindlecraft.sh
 
-Links:
+## Tested Kindle
+
+- Kindle Colorsoft
+
+On other Kindles the setup asks: `KindleCraft hasn't been tested for your Kindle. Continue? [Y] Yes [N] No`
+
+## Ready-made files
 
 - https://theamyestone.github.io/repo/files/rd-132211.jar
 - https://theamyestone.github.io/repo/files/linux.ext3.zst
