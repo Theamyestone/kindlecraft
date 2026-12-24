@@ -12,7 +12,7 @@ KindleCraft is an app that lets users run Minecraft rd-132211 on jailbroken and 
 The installer adds **KindleCraft** to the Kindle Library. Then it starts the setup wizard in the terminal. The wizard asks you to connect the Kindle to a PC with a USB cable and copy 2 files:
 
 1. `rd-132211.jar` → into the `minecraft` folder on the Kindle drive
-2. `linux.ext3.gz` → into the top folder of the Kindle drive
+2. `linux.ext3.zst` → into the top folder of the Kindle drive
 
 Eject the Kindle after each copy. The wizard checks each file, patches the game for the Kindle screen, unpacks the Linux image and installs Java and X inside it (needs WiFi). When it says **SUCCESS**, open **KindleCraft** from the Kindle Library to play.
 
@@ -25,7 +25,7 @@ You can also run the wizard again at any time:
 - KPM repo: https://theamyestone.github.io/repo/kpm/manifest.v2.json
 - Package: https://theamyestone.github.io/repo/kpm/packages/kindlecraft-standalone/artifacts/kindlecraft-standalone_1.0.0_kindlehf.kpkg
 - Setup file 1: https://theamyestone.github.io/repo/files/rd-132211.jar
-- Setup file 2: https://theamyestone.github.io/repo/files/linux.ext3.gz
+- Setup file 2: https://theamyestone.github.io/repo/files/linux.ext3.zst
 
 ## Needs
 
